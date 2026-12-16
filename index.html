@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-mode="zen">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="ZenQuest — An adaptive task list management workspace reconciling minimalist Zen focus and vibrant Arcade gamification on one shared reactive store."
+    />
+    <meta name="theme-color" content="#fafaf9" id="theme-color-meta" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <title>ZenQuest — Adaptive Task Workspace</title>
+    <!-- Synchronous FOUC guard: applies persisted mode before first paint -->
+    <script>
+      (function () {
+        try {
+          var mode = localStorage.getItem('zenquest-mode-flag');
+          if (mode !== 'arcade' && mode !== 'zen') {
+            var raw = localStorage.getItem('zenquest-store-v1');
+            if (raw) {
+              var parsed = JSON.parse(raw);
+              if (parsed && parsed.state && parsed.state.resolvedMode === 'arcade') {
+                mode = 'arcade';
+              }
+            }
+          }
+          var resolved = mode === 'arcade' ? 'arcade' : 'zen';
+          var root = document.documentElement;
+          root.setAttribute('data-mode', resolved);
+          if (resolved === 'arcade') {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+          var meta = document.getElementById('theme-color-meta');
+          if (meta) meta.setAttribute('content', resolved === 'arcade' ? '#09090f' : '#fafaf9');
+        } catch (e) {
+          document.documentElement.setAttribute('data-mode', 'zen');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
