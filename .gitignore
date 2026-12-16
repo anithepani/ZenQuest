@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build outputs (standalone/ is packaged in the LMS zip but kept out of git)
+dist/
+standalone/
+coverage/
+
+# Logs & OS noise
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Editor & test artifacts
+.vscode/*
+!.vscode/extensions.json
+playwright-report/
+test-results/
