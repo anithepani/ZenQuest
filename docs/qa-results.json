@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-12-17T12:52:15.514Z",
+  "checks": [
+    {
+      "name": "Initial mode is Zen",
+      "pass": true,
+      "detail": "data-mode=zen"
+    },
+    {
+      "name": "6 demo tasks pre-seeded",
+      "pass": true,
+      "detail": "count=6"
+    },
+    {
+      "name": "Command Palette opens cleanly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Zen mobile (375px) zero horizontal overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile task detail bottom sheet opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Auto mode starts in Zen",
+      "pass": true,
+      "detail": "data-mode=zen"
+    },
+    {
+      "name": "aria-live announces Auto mode switch",
+      "pass": true,
+      "detail": "Switched to Auto adaptive mode starting in Zen"
+    },
+    {
+      "name": "Auto mode blooms into Arcade after 3 tasks",
+      "pass": true,
+      "detail": "data-mode=arcade"
+    },
+    {
+      "name": "Lazy Arcade HUD mounted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Combo Meter active after rapid completions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "aria-live announces bloom",
+      "pass": true,
+      "detail": "Completed \"Benchmark Lighthouse mobile bundle\". Auto mode bloomed into Arcade mode."
+    },
+    {
+      "name": "Arcade mobile (375px) zero horizontal overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pin Zen persists across reload",
+      "pass": true,
+      "detail": "mode=zen, pref=zen"
+    },
+    {
+      "name": "prefers-reduced-motion media query active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Standalone file:// loads seeded tasks",
+      "pass": true,
+      "detail": "count=6"
+    },
+    {
+      "name": "Standalone file:// switches to Arcade cleanly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Zero console errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Zero uncaught page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": []
+}
