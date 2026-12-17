@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 540" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="arcadeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0891b2"/>
+    </marker>
+  </defs>
+
+  <rect width="1100" height="540" rx="18" fill="url(#bg)" stroke="#cbd5e1"/>
+  <text x="40" y="42" font-size="22" font-weight="700" fill="#0f172a">ZenQuest — Dual-Mode System Architecture</text>
+  <text x="40" y="64" font-size="13" fill="#475569">Single reactive state engine reconciling Minimalist Utility (Set 1) &amp; Gamified Engagement (Set 2) via lazy code-splitting</text>
+
+  <!-- Input & A11y Layer -->
+  <rect x="40" y="96" width="230" height="170" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="58" y="122" font-size="12" font-weight="700" fill="#0f172a" letter-spacing="0.6">INPUT &amp; ACCESSIBILITY</text>
+  <rect x="58" y="136" width="194" height="34" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <text x="68" y="158" font-size="10.5" fill="#1e293b">QuickCapture (!high #tag @today)</text>
+  <rect x="58" y="178" width="194" height="34" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <text x="70" y="200" font-size="12" fill="#1e293b">cmdk Palette (⌘K / / / N / Esc)</text>
+  <rect x="58" y="220" width="194" height="32" rx="8" fill="#ecfeff" stroke="#a5f3fc"/>
+  <text x="70" y="241" font-size="11.5" font-weight="600" fill="#0e7490">aria-live ModeAnnouncer</text>
+
+  <!-- Shared Core Store -->
+  <rect x="330" y="96" width="290" height="240" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <text x="350" y="122" font-size="12" font-weight="700" fill="#0f172a" letter-spacing="0.6">SINGLE SOURCE OF TRUTH</text>
+  <rect x="350" y="138" width="250" height="44" rx="8" fill="#0f172a"/>
+  <text x="368" y="157" font-size="12.5" font-weight="700" fill="#f8fafc">Zustand Store (useTaskStore)</text>
+  <text x="368" y="173" font-size="11" fill="#94a3b8">tasks · filter · mode · xp · streak · badges</text>
+
+  <rect x="350" y="192" width="120" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="362" y="210" font-size="11" font-weight="600" fill="#0f172a">taskParser.ts</text>
+  <text x="362" y="225" font-size="10.5" fill="#475569">NL + JSON validator</text>
+
+  <rect x="480" y="192" width="120" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="492" y="210" font-size="11" font-weight="600" fill="#0f172a">Auto State</text>
+  <text x="492" y="225" font-size="10.5" fill="#475569">3 tasks → bloom</text>
+
+  <rect x="350" y="244" width="250" height="36" rx="8" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <text x="368" y="266" font-size="11.5" font-weight="600" fill="#166534">localStorage Persist v1 + FOUC Flag</text>
+
+  <rect x="350" y="288" width="250" height="34" rx="8" fill="#fefce8" stroke="#fde68a"/>
+  <text x="368" y="309" font-size="11.5" font-weight="600" fill="#854d0e">Silent XP / Combo / Badge Engine</text>
+
+  <!-- View Transitions Bridge -->
+  <rect x="330" y="366" width="290" height="62" rx="12" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="352" y="392" font-size="12" font-weight="700" fill="#4c1d95">CSS View Transitions API Morph</text>
+  <text x="352" y="411" font-size="11" fill="#5b21b6">Radial clip-path + prefers-reduced-motion guard</text>
+
+  <!-- Zen UI (Set 1) -->
+  <rect x="680" y="96" width="380" height="145" rx="14" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1.8"/>
+  <text x="700" y="122" font-size="12" font-weight="700" fill="#18181b" letter-spacing="0.6">ZEN MODE — SET 1 (EAGER ENTRY)</text>
+  <text x="700" y="140" font-size="11" fill="#57534e">Light #FAFAF9 · 3 elements at rest · Mobile-first</text>
+  <rect x="700" y="154" width="166" height="34" rx="8" fill="#ffffff" stroke="#e7e5e4"/>
+  <text x="712" y="176" font-size="11.5" fill="#18181b">ZenTaskList (auto-animate)</text>
+  <rect x="876" y="154" width="164" height="34" rx="8" fill="#ffffff" stroke="#e7e5e4"/>
+  <text x="888" y="176" font-size="11.5" fill="#18181b">TaskDetailSheet (Radix)</text>
+  <rect x="700" y="196" width="340" height="30" rx="8" fill="#f4f4f2"/>
+  <text x="712" y="216" font-size="11" fill="#52525b">Zero gamification DOM · ≥44px touch targets · Fast FCP</text>
+
+  <!-- Arcade UI (Set 2) -->
+  <rect x="680" y="264" width="380" height="164" rx="14" fill="url(#arcadeGrad)" stroke="#22d3ee" stroke-width="1.8"/>
+  <text x="700" y="290" font-size="12" font-weight="700" fill="#22d3ee" letter-spacing="0.6">ARCADE MODE — SET 2 (LAZY CHUNK)</text>
+  <text x="700" y="308" font-size="11" fill="#cbd5e1">React.lazy + Suspense + ArcadeErrorBoundary</text>
+  <rect x="700" y="322" width="166" height="38" rx="8" fill="rgba(255,255,255,0.08)" stroke="rgba(34,211,238,0.4)"/>
+  <text x="712" y="339" font-size="11" font-weight="600" fill="#f8fafc">GamificationHUD</text>
+  <text x="712" y="353" font-size="10" fill="#94a3b8">XP · Ring · Streak · Bars</text>
+  <rect x="876" y="322" width="164" height="38" rx="8" fill="rgba(255,255,255,0.08)" stroke="rgba(167,139,250,0.4)"/>
+  <text x="888" y="339" font-size="11" font-weight="600" fill="#f8fafc">SortableQuestList</text>
+  <text x="888" y="353" font-size="10" fill="#94a3b8">@dnd-kit · Tabs · Subtasks</text>
+  <rect x="700" y="370" width="166" height="42" rx="8" fill="rgba(255,255,255,0.08)" stroke="rgba(52,211,153,0.4)"/>
+  <text x="712" y="388" font-size="11" font-weight="600" fill="#34d399">FocusBossTimer</text>
+  <text x="712" y="402" font-size="10" fill="#cbd5e1">Zen Spotlight (+50 XP)</text>
+  <rect x="876" y="370" width="164" height="42" rx="8" fill="rgba(255,255,255,0.08)" stroke="rgba(251,191,36,0.4)"/>
+  <text x="888" y="388" font-size="11" font-weight="600" fill="#fbbf24">Confetti &amp; Web Audio</text>
+  <text x="888" y="402" font-size="10" fill="#cbd5e1">Dynamic import · 0 KB SFX</text>
+
+  <!-- Dual Build Footer -->
+  <rect x="40" y="454" width="1020" height="60" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="60" y="479" font-size="12" font-weight="700" fill="#0f172a">DUAL BUILD PIPELINE:</text>
+  <text x="220" y="479" font-size="12" fill="#0e7490" font-weight="600">1. vite.config.ts → dist/ (Code-Split + PWA Service Worker + Lighthouse Audits)</text>
+  <text x="220" y="499" font-size="12" fill="#6d28d9" font-weight="600">2. vite.preview.config.ts → standalone/index.html (Single-file zero-server file:// grading preview)</text>
+
+  <!-- Connectors -->
+  <line x1="270" y1="180" x2="328" y2="180" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="620" y1="168" x2="678" y2="168" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="620" y1="298" x2="678" y2="338" stroke="#0891b2" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+  <line x1="475" y1="336" x2="475" y2="364" stroke="#6d28d9" stroke-width="1.8" marker-end="url(#arrow)"/>
+</svg>
